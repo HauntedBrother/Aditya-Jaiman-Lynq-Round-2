@@ -1,0 +1,5 @@
+google-generativeai
+pypdf
+fastmcp
+requests
+streamlit
